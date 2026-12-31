@@ -1,7 +1,7 @@
 // 논문 목록 (홈 대표 논문, 논문 목록에서 함께 사용)
 // 새 논문은 맨 위에 한 줄 추가: y 연도, a 저자, t 제목, j 학술지, v 권(호), pg 페이지, d 게재일, doi(있으면), intl:true(국제 학술지만), tags 필터용
 const PUBS = [
-  {y:2026, a:"<strong>임경애</strong>, 김남용, 이윤수", t:"조용한 사직 측정도구 타당화 연구", j:"기업교육과 인재연구", v:"00(0)", pg:"00-00", d:"2026.12.31 게재 확정", tags:["측정도구 타당화"]},
+  {y:2026, a:"<strong>임경애</strong>, 김남용, 이윤수", t:"조용한 사직 측정도구 타당화 연구", j:"기업교육과 인재연구", v:"28(4)", pg:"243-275", d:"2026.12.31", tags:["측정도구 타당화"]},
   {y:2026, a:"<strong>임경애</strong>, 배수완, 이윤수", t:"생성형 AI 사용 근로자의 인식 유형화 연구: 잠재 프로파일 분석을 중심으로", j:"휴먼웨어연구", v:"9(3)", pg:"85-115", d:"2026.12.31", tags:["잠재프로파일"]},
   {y:2026, a:"Yoo, S., Kim, S., <strong>Lim, K.</strong>, & Lee, Y.", t:"Training investment indicators beyond cost: Analyzing the impact of training on organizational outcomes", j:"The International Journal of Human Resource Management", v:"37(11)", pg:"2138-2167", d:"2026.09.26", doi:"10.1080/09585192.2026.2737821", intl:true, tags:[], featured:true},
   {y:2026, a:"<strong>임경애</strong>", t:"2차 베이비부머 근로자의 일중독과 직무만족의 관계: 자아존중감과 직무 불안정성의 조절된 매개효과", j:"HRD연구", v:"28(3)", pg:"61-89", d:"2026.08.31", tags:["매개 및 조절"]},
